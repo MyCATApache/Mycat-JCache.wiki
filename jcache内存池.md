@@ -4,7 +4,7 @@ JCache 内部存储涉及到的概念:
 
 2.slab  相当于page 的概念,一个slab由多个item组成.
 
-3.slabclass 一个 slabclass 由多个slab组成.
+3.slabclass 一个 slabclass 由多个slab组成.记录了当前已分配了多少slab,空间item链表 等信息.
 
 4.pool  全局唯一的一个容器.负责 slabclass,slab,item 的生命周期.
 
@@ -27,4 +27,13 @@ JCache 内部存储涉及到的概念:
 |13|suffix| 格式为: '' "flags" '' "nbytes" \r \n  .  '' 代表  一个空的字符<br>例如: 如果 flags=32 （32 代表字符串）, nbytes=15 （ 15 代表 value 的byte[] 长度.）.<br>那么 nsuffix = ''32''15\r\n.<br>
 |14|value|将客户端传递进来的value + \r\n后存储.
 
+### [slabclass 结构](https://github.com/MyCATApache/Mycat-JCache/blob/master/src/main/java/io/mycat/jcache/util/SlabClassUtil.java)
 
+|字段|说明|
+|----|-----
+|size|
+|size|
+|size|
+|size|
+|size|
+|size|
