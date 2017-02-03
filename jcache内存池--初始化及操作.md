@@ -13,8 +13,10 @@
 相关代码参见: DefaultSlabsImpl.slabs_init  方法.
 
 
-
+####jcache 内存结构图1
 ![slabclass和slab、item以及free list之间的关系](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/slabs.png)
+####jcache 内存结构图2
+![](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/slabs1.png)
 
 为item分配合适的chunk
 =====
