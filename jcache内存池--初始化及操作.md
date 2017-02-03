@@ -15,3 +15,6 @@
 
 
 ![slabclass和slab、item以及free list之间的关系](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/slabs.png)
+
+为item分配合适的chunk
+=====
