@@ -21,3 +21,15 @@
 为item分配合适的chunk
 =====
 ![](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/item.png)
+
+#### 分配一个item
+1. 分配一个item 时,会先检查空闲列表中，是否有空闲的chunk,如果有就从空闲列表中获取.
+2. 如果没有,说明预分配的slab 已经用完,需要新分配一个slab.
+3. 如果分配成功,初始化这个slab,并将切割出来的chunk 放入到 空闲列表中.
+4. 从空闲列表中取出一个chunk,分配给item.
+相关代码参见:DefaultSlabsImpl.slabs_alloc 方法.
+
+#### 释放一个item
+1.当item 的引用计数recount=0 的时候,item会被释放掉.
+2.释放item后，对应的chunk会被放进空闲列表中.
+相关代码参见:DefaultSlabsImpl.slabs_free 方法.
