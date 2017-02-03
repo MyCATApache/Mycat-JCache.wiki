@@ -31,7 +31,7 @@ JCache 内部池涉及到的概念:
 
 ### [slabclass 结构](https://github.com/MyCATApache/Mycat-JCache/blob/master/src/main/java/io/mycat/jcache/util/SlabClassUtil.java)
 
-|#||字段|说明|
+|#|字段|说明|
 |---|----|-----
 |1|size|  当前 slabclass 内 分配的item 的大小.
 |2|perslab|  当前slabclass ，每个slab可以分配多少个item 
