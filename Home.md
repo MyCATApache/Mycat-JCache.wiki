@@ -8,8 +8,8 @@ jcache 是用java 开发,需要有 java8 以上运行环境。
 
 二进制包可以有两种方式获取:
 
-下载release 版本 二进制包。
-编译工程.自动生成二进制包.项目采用maven 构建。
+1. 下载release 版本 二进制包。
+2. 编译工程.自动生成二进制包.项目采用maven 构建。
 
 windows 下 可以在命令窗口下运行 bin 目录下的startup.bat 文件。
 
