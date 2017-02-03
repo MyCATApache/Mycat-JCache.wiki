@@ -2,7 +2,7 @@
 
 JCache 内部池涉及到的概念:
 -----
-1.chunk jcache 存储的最小单元.一般存储item.
+1.chunk jcache 存储的最小单元.用于存储item.
 
 2.slab  相当于page 的概念,一个slab会被切割成 多个chunk
 
