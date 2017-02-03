@@ -20,3 +20,4 @@
 
 为item分配合适的chunk
 =====
+![](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/item.png)
