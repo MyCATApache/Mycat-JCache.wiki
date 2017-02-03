@@ -31,15 +31,15 @@ JCache 内部池涉及到的概念:
 
 ### [slabclass 结构](https://github.com/MyCATApache/Mycat-JCache/blob/master/src/main/java/io/mycat/jcache/util/SlabClassUtil.java)
 
-|字段|说明|
-|----|-----
-|size|  当前 slabclass 内 分配的item 的大小.
-|perslab|  当前slabclass ，每个slab可以分配多少个item 
-|slots| 当前空闲的item 的集合对应的内存首地址,所有空闲的item 都放到 slots 集合里面
-|sl_curr| 当前slabclass 空闲的item 的 数量.
-|slab_list| 已分配的slab 的集合对应的内存首地址.
-|list_size| slab_list 的 大小
-|requested| 已经使用的所有 item 的总大小.不包括空闲的.
+|#||字段|说明|
+|----|----|-----
+|1|size|  当前 slabclass 内 分配的item 的大小.
+|2|perslab|  当前slabclass ，每个slab可以分配多少个item 
+|3|slots| 当前空闲的item 的集合对应的内存首地址,所有空闲的item 都放到 slots 集合里面
+|4|sl_curr| 当前slabclass 空闲的item 的 数量.
+|5|slab_list| 已分配的slab 的集合对应的内存首地址.
+|6|list_size| slab_list 的 大小
+|7|requested| 已经使用的所有 item 的总大小.不包括空闲的.
 
 初始化
 =====
