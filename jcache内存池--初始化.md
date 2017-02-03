@@ -9,3 +9,4 @@
 
 相关代码参见: DefaultSlabsImpl.slabs_init  方法.
 
+![slabclass和slab、item以及free list之间的关系](https://github.com/MyCATApache/Mycat-JCache/blob/master/doc/res/slabs.png)
