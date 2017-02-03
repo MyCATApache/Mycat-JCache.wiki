@@ -35,7 +35,7 @@ JCache 内部池涉及到的概念:
 |---|----|-----
 |1|size|  当前 slabclass 内 分配的item 的大小.
 |2|perslab|  当前slabclass ，每个slab可以分配多少个item 
-|3|slots| 当前空闲的item 的集合对应的内存首地址,所有空闲的item 都放到 slots 集合里面
+|3|slots| 当前空闲的item 的空闲列表 对应的内存首地址,所有空闲的item 都放到 slots 空闲列表 里面
 |4|sl_curr| 当前slabclass 空闲的item 的 数量.
 |5|slab_list| 已分配的slab 的集合对应的内存首地址.
 |6|list_size| slab_list 的 大小
